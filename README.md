@@ -8,6 +8,7 @@
 
 [![AgentForge](https://img.shields.io/badge/AgentForge-agentforge.codes-f97316?style=for-the-badge)](https://agentforge.codes)
 [![X](https://img.shields.io/badge/X-%40joerg__peetz-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/joerg_peetz)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-joergpeetz-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joergpeetz/)
 [![Open to work](https://img.shields.io/badge/Open_to-Hybrid_Security_%2B_AI_Roles-2563eb?style=for-the-badge)](#-lets-talk)
 
 📍 Cork, Ireland · 🇩🇪 German native · 🌍 Remote Ireland/EU · Hybrid Ireland
@@ -82,7 +83,7 @@ I'm actively looking for a **hybrid security + AI role** — remote across Irela
 
 If you're building agents that need permissions, approvals and evidence, or a security team trying to make AI safe enough to ship, I'd like to hear from you.
 
-**[agentforge.codes](https://agentforge.codes)** · **[@joerg_peetz](https://x.com/joerg_peetz)**
+**[agentforge.codes](https://agentforge.codes)** · **[LinkedIn](https://www.linkedin.com/in/joergpeetz/)** · **[@joerg_peetz](https://x.com/joerg_peetz)**
 
 ---
 
